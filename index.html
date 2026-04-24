@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陳昱丞 | 個人作品集 - 屏東科技大學</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #10b981, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.1), transparent),
+                        radial-gradient(circle at bottom left, rgba(59, 130, 246, 0.1), transparent);
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: #10b981;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- 導覽列 -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md z-50 border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tight text-slate-900">
+                Cheng<span class="text-emerald-500">.</span>
+            </div>
+            <div class="hidden md:flex space-x-10 font-medium text-slate-600">
+                <a href="#home" class="nav-link hover:text-emerald-600">首頁</a>
+                <a href="#about" class="nav-link hover:text-emerald-600">關於我</a>
+                <a href="#education" class="nav-link hover:text-emerald-600">學習歷程</a>
+                <a href="#projects" class="nav-link hover:text-emerald-600">專案作品</a>
+                <a href="#contact" class="nav-link hover:text-emerald-600">聯絡方式</a>
+            </div>
+            <button class="md:hidden text-slate-600" id="mobile-menu-btn">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- 手機選單 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-6 py-6 border-b border-slate-100 space-y-4">
+            <a href="#home" class="block font-medium">首頁</a>
+            <a href="#about" class="block font-medium">關於我</a>
+            <a href="#education" class="block font-medium">學習歷程</a>
+            <a href="#projects" class="block font-medium">專案作品</a>
+            <a href="#contact" class="block font-medium">聯絡方式</a>
+        </div>
+    </nav>
+
+    <!-- 主視覺區塊 -->
+    <section id="home" class="hero-gradient pt-40 pb-24 md:pt-56 md:pb-40 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-flex items-center space-x-2 bg-emerald-50 text-emerald-700 px-4 py-2 rounded-full text-sm font-semibold mb-8 border border-emerald-100">
+                <span class="relative flex h-2 w-2">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                </span>
+                <span>正在探索新技術的大學生</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-8 text-slate-900 tracking-tight">
+                你好，我是 <span class="gradient-text">陳昱丞</span>
+            </h1>
+            <p class="text-lg md:text-2xl text-slate-600 mb-12 max-w-2xl mx-auto leading-relaxed">
+                就讀於 <span class="font-bold text-slate-800">國立屏東科技大學</span>。
+                熱衷於解決問題，並致力於透過持續學習來創造價值。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-5">
+                <a href="#projects" class="bg-slate-900 text-white px-10 py-4 rounded-xl font-bold hover:bg-slate-800 transition shadow-xl">
+                    瀏覽我的作品
+                </a>
+                <a href="#contact" class="bg-white border border-slate-200 text-slate-700 px-10 py-4 rounded-xl font-bold hover:bg-slate-50 transition">
+                    與我聯絡
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 關於我 -->
+    <section id="about" class="py-24 bg-white px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-emerald-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+                    <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-blue-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+                    <div class="relative bg-slate-200 rounded-3xl overflow-hidden aspect-square border-8 border-white shadow-2xl">
+                        <!-- 建議放上你的照片，目前為示意圖 -->
+                        <div class="absolute inset-0 flex items-center justify-center text-slate-400">
+                            <i class="fas fa-user-graduate text-8xl"></i>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 flex items-center">
+                        <span class="w-10 h-1 h-1 bg-emerald-500 mr-4 rounded-full"></span>
+                        關於我
+                    </h2>
+                    <p class="text-slate-600 text-lg mb-6 leading-relaxed">
+                        我是陳昱丞，目前就讀於屏東科技大學。我是一個充滿好奇心且樂於接受挑戰的人。在校期間，我積極參與課程與實作，培養了嚴謹的邏輯思維與獨立思考能力。
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+                        <div class="p-4 bg-slate-50 rounded-xl">
+                            <p class="text-xs text-slate-400 uppercase font-bold tracking-widest mb-1">學籍單位</p>
+                            <p class="font-bold text-slate-900">國立屏東科技大學</p>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-xl">
+                            <p class="text-xs text-slate-400 uppercase font-bold tracking-widest mb-1">聯絡識別</p>
+                            <p class="font-bold text-slate-900">Cheng20050924</p>
+                        </div>
+                    </div>
+                    <div class="mt-10 flex space-x-6">
+                        <a href="#" class="text-slate-400 hover:text-emerald-500 text-2xl transition"><i class="fab fa-github"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-emerald-500 text-2xl transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-emerald-500 text-2xl transition"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 教育/學習歷程 -->
+    <section id="education" class="py-24 bg-slate-50 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">學習歷程</h2>
+            <div class="space-y-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 flex items-start gap-6">
+                    <div class="bg-emerald-100 p-4 rounded-xl text-emerald-600">
+                        <i class="fas fa-university text-2xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">國立屏東科技大學</h3>
+                        <p class="text-emerald-600 font-medium mb-2">大學部 / 在學中</p>
+                        <p class="text-slate-500">在南台灣最美麗的校園中學習，專注於專業知識的累積並積極參與校內外專案實作。</p>
+                    </div>
+                </div>
+                <!-- 這裡可以增加高中或其他經歷 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品展示 -->
+    <section id="projects" class="py-24 bg-white px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">專案作品</h2>
+                <p class="text-slate-500">以下是我在學期間參與或獨立完成的項目</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 作品 1 -->
+                <div class="card-hover bg-slate-50 rounded-2xl overflow-hidden border border-slate-100">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center">
+                        <i class="fas fa-lightbulb text-5xl text-slate-300"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold mb-3">課堂研究專案</h3>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">關於專業領域的深度探討，展示了我對問題的分析與研究能力。</p>
+                        <div class="flex items-center text-emerald-600 font-bold text-sm">
+                            瞭解更多 <i class="fas fa-chevron-right ml-2 text-xs"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- 作品 2 -->
+                <div class="card-hover bg-slate-50 rounded-2xl overflow-hidden border border-slate-100">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center text-slate-300">
+                        <i class="fas fa-code-branch text-5xl"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold mb-3">數位工具開發</h3>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">利用程式工具優化日常學習流程，提升工作效率的小型專案。</p>
+                        <div class="flex items-center text-emerald-600 font-bold text-sm">
+                            瞭解更多 <i class="fas fa-chevron-right ml-2 text-xs"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- 作品 3 -->
+                <div class="card-hover bg-slate-50 rounded-2xl overflow-hidden border border-slate-100">
+                    <div class="h-48 bg-slate-200 flex items-center justify-center text-slate-300">
+                        <i class="fas fa-users text-5xl"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold mb-3">社團與團隊協作</h3>
+                        <p class="text-slate-600 text-sm mb-6 leading-relaxed">在團隊中擔任核心角色，協助策劃並執行大型活動，展現溝通能力。</p>
+                        <div class="flex items-center text-emerald-600 font-bold text-sm">
+                            瞭解更多 <i class="fas fa-chevron-right ml-2 text-xs"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡方式 -->
+    <section id="contact" class="py-24 bg-slate-900 text-white px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-8">準備好一起合作了嗎？</h2>
+            <p class="text-slate-400 text-lg mb-12">如果你有任何問題或合作意願，歡迎透過以下方式聯繫我</p>
+            <div class="grid md:grid-cols-2 gap-8 text-left mb-16">
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700">
+                    <p class="text-slate-500 font-bold uppercase text-xs tracking-widest mb-4">電子郵件</p>
+                    <p class="text-xl font-medium">cheng20050924@example.com</p>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700">
+                    <p class="text-slate-500 font-bold uppercase text-xs tracking-widest mb-4">學籍位置</p>
+                    <p class="text-xl font-medium">屏東縣內埔鄉學府路1號 (NPUST)</p>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-slate-500">© 2024 陳昱丞. All rights reserved.</p>
+                <div class="flex space-x-6 text-slate-500">
+                    <span>Cheng20050924</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // 行動裝置選單
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // 點擊連結關閉選單
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => menu.classList.add('hidden'));
+        });
+    </script>
+</body>
+</html>
